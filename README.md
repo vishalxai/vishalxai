@@ -45,7 +45,7 @@ Focused on solving business problems using **Machine Learning, Data Analytics, a
 - 🔗 [LinkedIn](https://linkedin.com/in/vishalxai)  
 - 🐦 [X (Twitter)](https://x.com/vishalxai)  
 - 🌐 [Portfolio Website](https://vishalxai.netlify.app) *(coming soon)*  
-- 📧 vishal.ai.engineer@gmail.com  
+- 📧 vishal19388@gmail.com  
 
 ---
 
