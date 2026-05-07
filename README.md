@@ -1,52 +1,50 @@
-# Hi there, I'm Vishal 👋  
-### AI/ML Engineer | Data Scientist | Python & Streamlit Developer  
+# Hi, I'm Vishal Singh 👋
 
-🚀 I’m passionate about building **real-world AI/ML applications** — from data to deployment.  
-Focused on solving business problems using **Machine Learning, Data Analytics, and Automation.**
+### AI/ML Engineer | Agentic AI & LLM Specialist | RAG & Multi-Agent Systems
 
----
-
-## 🧠 Current Focus
-- Improving model interpretability with SHAP & LIME  
-- Building & deploying Streamlit/Flask apps  
-- Learning LLM fundamentals & prompt engineering  
-- Completing Andrew Ng’s Machine Learning Specialization  
+🚀 Building production-grade **Generative AI systems** — from LLM pipelines to Agentic AI solutions.  
+Focused on **RAG architectures, Multi-Agent Systems, and end-to-end AI deployment.**
 
 ---
 
-## 🧩 Featured Projects
+## 🤖 Featured AI Projects
+
 | Project | Description | Tech Stack |
-|----------|--------------|-------------|
-| [🩺 Healthcare Premium Prediction](https://github.com/vishalxai/Healthcare-Premium-Prediction) | Predicts insurance premium based on user data | Python, Pandas, Scikit-learn, Streamlit |
-| [📞 Telco Customer Churn](https://github.com/vishalxai/telco_customer_churn) | Predicts telecom customer churn using ML models | Python, XGBoost, Streamlit, Pandas |
-| [💰 Loan Approval ML App](https://github.com/vishalxai/loan_approval_ml_app) | Predicts loan eligibility using applicant details | Python, Scikit-learn, Streamlit |
-| [⏱️ Pomodoro Timer](https://github.com/vishalxai/-Pomodoro_timer) | Productivity app built in Python | Tkinter, Python |
+|---|---|---|
+| [🔍 DocRAG Search Engine](https://github.com/vishalxai/DocRAGSearch-Modular-Engine) | Enterprise RAG pipeline with LangGraph state-machines + Qdrant. Ragas Faithfulness: 1.00 | LangChain, LangGraph, Qdrant, Ragas, Docker |
+| [🧠 Data Analyser GPT](https://github.com/vishalxai/Data_Analyser_GPT) | Multi-Agent system using AutoGen + Llama 3 — autonomously writes, debugs & executes Python | AutoGen, Llama 3, Docker, HuggingFace |
+| [🔬 Autonomous Research Suite](https://github.com/vishalxai/Autonomous-Research-Intelligence-Suite) | Agentic research intelligence system for autonomous information gathering | LangGraph, LLM APIs, Python |
+| [🏥 Healthcare Premium Prediction](https://github.com/vishalxai/Healthcare-Premium-Prediction) | XGBoost ML pipeline with ~97% R² score, deployed on Streamlit with CI/CD | XGBoost, Streamlit, Docker, GitHub Actions |
 
 ---
 
 ## ⚙️ Tech Stack
-**Languages:** Python, SQL  
-**Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib, XGBoost  
-**Deployment:** Streamlit, Flask, Netlify  
-**Databases:** SQLite, MySQL  
-**Tools:** Git, VS Code, Jupyter, LangChain  
+
+**Generative AI & LLM:** LangChain · LangGraph · Microsoft AutoGen · RAG Pipelines · Prompt Engineering · Llama 3  
+**Vector Databases:** Qdrant · FAISS · Chroma  
+**Evaluation:** Ragas · MLflow · ROUGE  
+**ML & DL:** PyTorch · XGBoost · Scikit-Learn · NLP  
+**Engineering:** Python (Expert) · SQL · FastAPI · Pandas · NumPy  
+**DevOps & MLOps:** Docker · CI/CD (GitHub Actions) · Git · Streamlit · MLOps  
 
 ---
 
 ## 🧭 About Me
-- 🎯 Transitioned from Mechanical Engineering → AI/ML  
-- 🧩 Building projects to master applied data science  
-- 🌍 Based in Bangalore, exploring real-world AI opportunities  
-- 💬 Let’s discuss AI, ML, Data, and tech career growth  
+
+- 🤖 Specializing in **Agentic AI, LLM Orchestration, and Multi-Agent Systems**
+- 🏭 2+ years building production AI systems — ETL pipelines, forecasting models, LLM automation
+- 📊 Benchmarked RAG systems with Ragas evaluation framework (Faithfulness: 1.00)
+- 🌍 Based in Bengaluru, open to AI Engineer roles
+- 💬 Let's discuss Agentic AI, RAG, LLMs, and production ML systems
 
 ---
 
 ## 📫 Connect With Me
-- 🔗 [LinkedIn](https://linkedin.com/in/vishalxai)  
-- 🐦 [X (Twitter)](https://x.com/vishalxai)  
-- 🌐 [Portfolio Website](https://vishalxai.netlify.app) *(coming soon)*  
-- 📧 vishal19388@gmail.com  
+
+- 🔗 [LinkedIn](https://linkedin.com/in/vishalxai)
+- 🐦 [X (Twitter)](https://x.com/vishalxai)
+- 📧 vishal19388@gmail.com
 
 ---
 
-> _“The goal isn’t just to learn AI — it’s to build something that matters.”_
+> *"Anyone can build a RAG pipeline. Very few can measure if it actually works."*
